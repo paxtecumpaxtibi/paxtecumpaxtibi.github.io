@@ -6,7 +6,7 @@ import tempfile
 import sys
 
 # Definição do arquivo de entrada (argumento ou padrão)
-input_file = sys.argv[1] if len(sys.argv) > 1 else "docs/30112026.docx"
+input_file = sys.argv[1] if len(sys.argv) > 1 else "docs/03122026.docx"
 
 # Carrega o documento Word
 try:
