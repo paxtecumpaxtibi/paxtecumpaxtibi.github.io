@@ -74,7 +74,8 @@ const messageFiles = [
     , '0101_25112026.html'
     , '0102_30112026.html'
     , '0103_03122026.html'
-    , '0104_16122026.html'];
+    , '0104_16122026.html'
+    , '0105_18122026.html'];
 
 if (navToggle && navLinks) {
     navToggle.addEventListener('click', () => {
