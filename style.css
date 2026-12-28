@@ -144,7 +144,7 @@ header > nav { margin-left:auto; }
 .reading-page p, .reading-page li { font-size:clamp(16px,1.2vw,18px);line-height:1.9;overflow-wrap:anywhere; }
 .reading-page .legacy-article, .prayer-body { max-width:76ch;margin:30px auto; }
 .reading-page .prece { color:var(--gold);font-style:italic; }
-.reading-page .inc { color:var(--muted); }
+.reading-page .inc { color:var(--muted); font-style:italic;    font-weight: normal;}
 .reading-heading { border-bottom:1px solid var(--line);padding-bottom:24px;margin-bottom:32px; }
 .reading-heading p { color:var(--muted); }
 .legacy-date,.pill-label { color:var(--gold);font-size:12px!important;letter-spacing:1.5px; }
